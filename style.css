@@ -1917,3 +1917,20 @@ footer a:focus-visible {
 @media (max-width: 420px) {
     .logo-role { display: none; }
 }
+
+/* --- PAGINA MONTAGGIO REEL --- */
+.packages--four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .packages--four { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .packages--four { grid-template-columns: 1fr; } }
+.package-per { margin: -10px 0 18px; font-size: 0.92rem; font-weight: 600; color: var(--accent-deep); }
+.package-cta { margin-top: auto; padding-top: 14px; justify-content: center; }
+.package .check-list { margin-bottom: 26px; }
+.trial-banner {
+    display: flex; align-items: center; justify-content: space-between; gap: 28px;
+    margin-top: 48px; padding: 30px; border: 1px solid var(--accent);
+    background: var(--bg-warm); border-radius: 4px;
+}
+.trial-banner h3 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 500; }
+.trial-banner p { margin: 0; color: var(--ink-soft); max-width: 640px; }
+.trial-banner .btn { flex-shrink: 0; }
+@media (max-width: 760px) { .trial-banner { flex-direction: column; align-items: flex-start; } }
